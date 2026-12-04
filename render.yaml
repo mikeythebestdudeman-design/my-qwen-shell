@@ -4,4 +4,4 @@ services:
     runtime: python
     plan: free
     buildCommand: pip install -r requirements.txt
-    startCommand: UVICORN_HOST=0.0.0.0 UVICORN_PORT=$PORT letta server
+    startCommand: python -m http.server $PORT & letta server
