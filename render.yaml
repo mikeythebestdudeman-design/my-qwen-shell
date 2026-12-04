@@ -4,4 +4,4 @@ services:
     runtime: python
     plan: free
     buildCommand: pip install -r requirements.txt
-    startCommand: letta server --host 0.0.0.0 --port $PORT
+    startCommand: letta server --backend local --listen ws://0.0.0.0:$PORT --openai-api
