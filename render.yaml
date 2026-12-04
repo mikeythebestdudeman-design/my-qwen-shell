@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: my-qwen-shell
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: letta server --host 0.0.0.0 --port $PORT
